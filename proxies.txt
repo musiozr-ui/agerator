@@ -1,0 +1,1 @@
+vless://e8bc70b7-bdde-4d22-85a1-2b886f84dba9@169.128.116.105:7230?security=reality&sni=www.amazon.com&fp=chrome&pbk=EbPAzjP5xVXN9_Piog4AaQSw8WYDA5_fHCgRoSp9ww8&sid=d9b465ae&type=tcp&flow=xtls-rprx-vision&encryption=none#Reality-XTLS-amazon.com
